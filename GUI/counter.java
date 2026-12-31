@@ -20,13 +20,15 @@ public class counter {
         JButton btn1 = new JButton(); // constructor can accept Text 
         btn1.setText("Increment");
         btn1.addActionListener(e -> {
+            System.out.println("Button Clicked");
             counter++;
             tf.setText("Increasing: "+ counter);
         });
-
-
+        
+        
         JButton btn2 = new JButton("Decrement");
         btn2.addActionListener(e -> {
+            System.out.println("Button Clicked");
             counter--;
             tf.setText("Decreasing: "+ counter);
         });
